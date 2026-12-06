@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LeadDock by OneClick Tools</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1, h2 {
+      color: #111827;
+    }
+    h1 {
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 12px;
+    }
+    h2 {
+      margin-top: 28px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .meta {
+      color: #6b7280;
+      font-size: 0.95rem;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for LeadDock by OneClick Tools</h1>
+    <p class="meta">Last updated: December 6, 2026</p>
+
+    <p>
+      <strong>LeadDock by OneClick Tools</strong> ("LeadDock", "we", "our", or "us") is a user-initiated Chrome Side Panel extension designed to help you capture selected web text and page metadata and save them as structured rows in your own Google Sheets spreadsheets.
+    </p>
+
+    <h2>1. Core Privacy Principles</h2>
+    <ul>
+      <li><strong>No External Content Servers:</strong> We do not collect, transmit, or store the text or web page content you capture on any developer-owned or third-party servers.</li>
+      <li><strong>No Background Scraping or Tracking:</strong> LeadDock never reads web pages in the background, does not crawl websites, and does not monitor or scan your browsing history. Every capture begins only when you explicitly trigger the extension.</li>
+      <li><strong>No Sale or Sharing of User Data:</strong> We do not sell, rent, trade, or share your personal information, Google account details, or captured records with any third parties.</li>
+    </ul>
+
+    <h2>2. Data Processed and Where It Is Stored</h2>
+    <ul>
+      <li><strong>Captured Text and Page Metadata:</strong> When you select text or trigger a capture, the selected content, page title, and page URL are processed locally inside your browser and stored temporarily in <code>chrome.storage.local</code> (as drafts or offline queue items) until exported to your selected Google Sheet or deleted by you.</li>
+      <li><strong>Google Sheets Destination Data:</strong> When you click <em>Dock</em>, LeadDock sends the structured fields directly from your browser to the Google Spreadsheet and worksheet tab you explicitly selected using the official Google Sheets API. Your records remain entirely under your control inside your own Google Drive account.</li>
+      <li><strong>Google OAuth Authentication:</strong> To connect your Google account, LeadDock uses Chrome's built-in identity API (<code>chrome.identity</code>) with minimal scopes (<code>spreadsheets</code> and <code>userinfo.email</code>) solely to display your connected email address and append rows to your chosen spreadsheet. Authentication tokens are managed locally by Chrome and are cleared when you click <em>Disconnect</em>.</li>
+    </ul>
+
+    <h2>3. Chrome Extension Permissions</h2>
+    <p>LeadDock requests only the permissions strictly necessary to perform its single purpose:</p>
+    <ul>
+      <li><strong>sidePanel:</strong> Displays the LeadDock capture, template mapping, and export interface alongside your active browser tab.</li>
+      <li><strong>activeTab:</strong> Grants temporary access to the active tab only after you explicitly interact with LeadDock (via context menu, extension icon, or keyboard shortcut) to read your selected text, page title, and URL.</li>
+      <li><strong>contextMenus:</strong> Adds the right-click <em>Capture selection</em> option so you can send highlighted text to the Side Panel.</li>
+      <li><strong>storage:</strong> Saves your template preferences, selected destination spreadsheet, draft captures, and offline pending queue locally on your device.</li>
+      <li><strong>identity:</strong> Enables secure Google OAuth sign-in so LeadDock can write captured rows to your selected Google Sheet.</li>
+    </ul>
+
+    <h2>4. Google API Services User Data Policy</h2>
+    <p>
+      LeadDock's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.
+    </p>
+
+    <h2>5. Data Retention and Your Control</h2>
+    <ul>
+      <li>Local drafts, pending queue items, and extension settings remain in your browser's local storage until exported, cleared, or until you uninstall the extension.</li>
+      <li>You can revoke LeadDock's access to your Google account at any time by clicking <em>Disconnect</em> inside the extension or via your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page.</li>
+      <li>Uninstalling the extension removes all locally stored extension data from Chrome.</li>
+    </ul>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy or how LeadDock handles data, you can contact the developer at:
+      <a href="mailto:bojic.davor@gmail.com">bojic.davor@gmail.com</a>
+    </p>
+
+    <p><a href="index.html">&larr; Back to LeadDock Home</a></p>
+  </main>
+</body>
+</html>
